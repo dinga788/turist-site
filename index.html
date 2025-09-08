@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0, minimum-scale=1.0">
+    <title>Туристическое агентство</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Istok+Web:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+    <link rel="stylesheet" type="text/css" href="/scripts/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="/scripts/slick/slick-theme.css"/>
+</head>
+<body>
+    <header>
+        <div class="headerContainer">
+            <nav>
+                <h3 class="nameCompanion">Название</h3>
+                <div class="burgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="navigation">
+                    <li class="navigationElement"><a href="#home" class="navigationElementA">Главная</a></li>
+                    <li class="navigationElement"><a href="#popular" class="navigationElementA">Популярное</a></li>
+                    <li class="navigationElement"><a href="#tours" class="navigationElementA">Туры</a></li>
+                    <li class="navigationElement"><a href="#about" class="navigationElementA">О нас</a></li>
+                    <li class="navigationElement"><a href="#news" class="navigationElementA">Новости</a></li>
+                    <li class="navigationElement"><a href="#contacts" class="navigationElementA">Контакты</a></li>
+                </ul>
+                <div class="socialAndZvonock">
+                    <div class="social">
+                        <img src="/src/image/telefon.svg" alt="телефон" class="telefon">
+                        <img src="/src/image/telegram.svg" alt="телеграм" class="telegram">
+                        <img src="/src/image/whatsApp.svg" alt="ватсап" class="whatsApp">
+                    </div>
+                    <button class="zvonock" id="zvonockBtn">Заказать звонок</button>
+                </div>
+            </nav>
+            <div class="mobileMenu">
+                <div class="mobileNav">
+                    <a href="#home" class="navigationElement">Главная</a>
+                    <a href="#popular" class="navigationElement">Популярное</a>
+                    <a href="#tours" class="navigationElement">Туры</a>
+                    <a href="#about" class="navigationElement">О нас</a>
+                    <a href="#news" class="navigationElement">Новости</a>
+                    <a href="#contacts" class="navigationElement">Контакты</a>
+                </div>
+                <div class="mobileSocial">
+                    <img src="/src/image/telefon.svg" alt="телефон">
+                    <img src="/src/image/telegram.svg" alt="телеграм">
+                    <img src="/src/image/whatsApp.svg" alt="ватсап">
+                </div>
+                <button class="mobileZvonock" id="mobileZvonockBtn">Заказать звонок</button>
+            </div>
+            <div class="privetstvie">
+                <h1>Откройте мир путешествий вместе с нами</h1>
+                <p class="individualTur">Индивидуальные туры, выгодные предложения и полное сопровождение от экспертов</p>
+                <button class="podobratTur" id="podobratTurBtn">Подобрать тур</button>
+            </div>
+            </div>
+    </header>
+
+    <main>
+        <section class="popular" id="popular">
+            <h2 class="popularTitle">Популярное</h2>
+            <div class="popularCards" id="popularCards">
+
+            </div>
+        </section>
+
+        <section class="aboutMe" id="about">
+            <h2 class="aboutMeTitle">О нас</h2>
+            <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <div class="workers">
+                <div class="worker">
+                    <img src="/src/image/workerImg.jpg" alt="">
+                    <h2 class="workerName">Дарья Иванова</h2>
+                    <p class="workerDescription">Гид со стажем 15 лет, эсперт по Направлению</p>
+                </div>
+
+                <div class="worker">
+                    <img src="/src/image/workerImg.jpg" alt="">
+                    <h2 class="workerName">Дарья Иванова</h2>
+                    <p class="workerDescription">Гид со стажем 15 лет, эсперт по Направлению</p>
+                </div>
+
+                <div class="worker">
+                    <img src="/src/image/workerImg.jpg" alt="">
+                    <h2 class="workerName">Дарья Иванова</h2>
+                    <p class="workerDescription">Гид со стажем 15 лет, эсперт по Направлению</p>
+                </div>
+
+                <div class="worker">
+                    <img src="/src/image/workerImg.jpg" alt="">
+                    <h2 class="workerName">Дарья Иванова</h2>
+                    <p class="workerDescription">Гид со стажем 15 лет, эсперт по Направлению</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="reclama" id="contacts">
+            <div class="reclamaContainer">
+                <div class="reclamaContent">
+                    <div class="reclamaText">
+                        <h2 class="reclamaTitle">Путешествуйте легко — мы берём на себя все заботы.</h2>
+                        <p class="reclamaDescription">Вы отдыхаете — <br> мы всё организуем.</p>
+                    </div>
+                    
+                    <form class="simpleForm" id="contactForm">
+                        <div class="formGroup">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Имя</label>
+                        </div>
+
+                        <div class="formGroup">
+                            <input type="tel" id="phone" name="phone" required placeholder=" " pattern="[\+]\d{1}\s[\(]\d{3}[\)]\s\d{3}[\-]\d{2}[\-]\d{2}" title="Формат: +7 (999) 999-99-99">
+                            <label for="phone">Телефон</label>
+                        </div>
+
+                        <button type="submit" class="submitBtn">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="hotTur" id="hotTours">
+            <div class="hotTurContainers">
+                <div class="hotTurContainer" dataTourId="102">
+                    <h2 class="hotTurTitle">Горящие туры — каждый день новые предложения</h2>
+                    <p class="hotTurDescription">Экономьте на перелёте — не на впечатлениях</p>
+                    <button class="hotTurBtn">Подробнее</button>
+                </div>
+
+                <div class="hotTurContainer" dataTourId="118">
+                    <h2 class="hotTurTitle">Горящие туры — каждый день новые предложения</h2>
+                    <p class="hotTurDescription">Экономьте на перелёте — не на впечатлениях</p>
+                    <button class="hotTurBtn">Подробнее</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="turs" id="tours">
+            <h2 class="turTitle">Туры</h2>
+            <div class="menu">
+                <div class="menuTitle">
+                    <h3 class="menuTitleElement">Меню</h3>
+                    <h3 class="menuTitleElement">Меню</h3>
+                    <h3 class="menuTitleElement">Меню</h3>
+                </div>
+                <div class="menuLine">
+                    <div class="menuLineElement"></div>
+                    <div class="menuLineElement"></div>
+                    <div class="menuLineElement"></div>
+                </div>
+            </div>
+
+            <div class="turSlider" id="turCardsContainer">
+                
+            </div>
+        </section>
+
+
+        <section class="news" id="news">
+            <h2 class="newsTitle">Новости</h2>
+            <div class="newsCards" id="newsCardsContainer">
+                
+            </div>
+        </section>
+    </main>
+    <script src="/scripts/index.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/scripts/slick/slick.min.js"></script>
+</body>
+</html>
