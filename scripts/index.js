@@ -4,74 +4,74 @@ const tours = [
         name: "Название тура в 2 строки",
         description: "Описание тура в 2 или 3 строки текста или как-то так",
         price: "99 999 ₽",
-        image: "/src/image/bacgroundImgPopular.jpg"
+        image: "src/image/bacgroundImgPopular.jpg"
     },
     {
         id: 2,
         name: "Название тура в 2 строки",
         description: "Описание тура в 2 или 3 строки текста или как-то так",
         price: "99 999 ₽",
-        image: "/src/image/bacgroundImgPopular.jpg"
+        image: "src/image/bacgroundImgPopular.jpg"
     },
     {
         id: 3,
         name: "Название тура в 2 строки",
         description: "Описание тура в 2 или 3 строки текста или как-то так",
         price: "99 999 ₽",
-        image: "/src/image/bacgroundImgPopular.jpg"
+        image: "src/image/bacgroundImgPopular.jpg"
     },
     {
         id: 4,
         name: "Название тура в 2 строки",
         description: "Описание тура в 2 или 3 строки текста или как-то так",
         price: "99 999 ₽",
-        image: "/src/image/bacgroundImgPopular.jpg"
+        image: "src/image/bacgroundImgPopular.jpg"
     }
 ];
 
 const tourCardsData = {
     menu1: [
-        { id: 101, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 102, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 103, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 104, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 105, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 106, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 107, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 107, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
+        { id: 101, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 102, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 103, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 104, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 105, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 106, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 107, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 107, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
     ],
     menu2: [
-        { id: 108, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "49 999 ₽" },
-        { id: 109, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 110, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 111, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 112, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 113, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 114, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 115, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
+        { id: 108, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "49 999 ₽" },
+        { id: 109, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 110, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 111, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 112, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 113, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 114, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 115, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
     ],
     menu3: [
-        { id: 116, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "59 999 ₽" },
-        { id: 117, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 118, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 119, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 120, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 121, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 122, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 123, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
+        { id: 116, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "59 999 ₽" },
+        { id: 117, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 118, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 119, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 120, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 121, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 122, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 123, image: "src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
     ]
 };
 
 const newsData = [
     {
-        image: "/src/image/bacgroundImg.jpg",
+        image: "src/image/bacgroundImg.jpg",
         date: "16 окт. 2025",
         readingTime: "5 мин.",
         title: "Как выбрать тур: советы экспертов",
         description: "Подобрали для вас полезные рекомендации — как сэкономить, выбрать отель и не забыть важное."
     },
     {
-        image: "/src/image/bacgroundImg.jpg",
+        image: "src/image/bacgroundImg.jpg",
         date: "16 окт. 2025",
         readingTime: "5 мин.",
         title: "Как выбрать тур: советы экспертов",
@@ -89,8 +89,8 @@ function createPopularTourCard(tour) {
                 <p class="turDescription">${tour.description}</p>
                 <div class="turCenaAndturButton">
                     <h3 class="turCena">${tour.price}</h3>
-                    <a href="/tour.html?id=${tour.id}" class="turButton">
-                        <img src="/src/image/strelka.svg" alt="Подробнее">
+                    <a href="tour.html?id=${tour.id}" class="turButton">
+                        <img src="src/image/strelka.svg" alt="Подробнее">
                     </a>
                 </div>
             </div>
@@ -106,8 +106,8 @@ function createNormalTourCard(cardData) {
                 <p class="turCardInfaDescription">${cardData.title}</p>
                 <div class="turCardInfaCenaAndBtn">
                     <h3 class="turCardInfaCena">от ${cardData.price}</h3>
-                    <a href="/tour.html?id=${cardData.id}" class="turCardInfaBtn">
-                        <img src="/src/image/strelkaBlack.svg" alt="Подробнее">
+                    <a href="tour.html?id=${cardData.id}" class="turCardInfaBtn">
+                        <img src="src/image/strelkaBlack.svg" alt="Подробнее">
                     </a>
                 </div>
             </div>
@@ -234,7 +234,7 @@ function setupHotTours() {
         button.addEventListener('click', function() {
             const container = this.closest('.hotTurContainer');
             const tourId = container.getAttribute('dataTourId');
-            if (tourId) window.location.href = `/tour.html?id=${tourId}`;
+            if (tourId) window.location.href = `tour.html?id=${tourId}`;
         });
     });
 }
