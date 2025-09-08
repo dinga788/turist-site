@@ -39,14 +39,14 @@ function setupZvonockButtons() {
     const zvonockBtn = document.getElementById('zvonockBtn');
     if (zvonockBtn) {
         zvonockBtn.addEventListener('click', function() {
-            window.location.href = '/index.html#contacts';
+            window.location.href = 'index.html#contacts';
         });
     }
 
     const mobileZvonockBtn = document.getElementById('mobileZvonockBtn');
     if (mobileZvonockBtn) {
         mobileZvonockBtn.addEventListener('click', function() {
-            window.location.href = '/index.html#contacts';
+            window.location.href = 'index.html#contacts';
             
             if (document.querySelector('.burgerMenu').classList.contains('active')) {
                 document.querySelector('.burgerMenu').classList.remove('active');
