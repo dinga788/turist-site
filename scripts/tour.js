@@ -1,3 +1,5 @@
+const domCache = {};
+
 function getUrlParameter(name) {
     const urlParams = new URLSearchParams(window.location.search);
     return urlParams.get(name);
@@ -18,13 +20,13 @@ function loadTourData() {
 }
 
 function setupNavigation() {
-    const burgerMenu = document.querySelector('.burgerMenu');
-    const mobileMenu = document.querySelector('.mobileMenu');
+    domCache.burgerMenu = document.querySelector('.burgerMenu');
+    domCache.mobileMenu = document.querySelector('.mobileMenu');
     
-    if (burgerMenu && mobileMenu) {
-        burgerMenu.addEventListener('click', function() {
+    if (domCache.burgerMenu && domCache.mobileMenu) {
+        domCache.burgerMenu.addEventListener('click', function() {
             this.classList.toggle('active');
-            mobileMenu.classList.toggle('active');
+            domCache.mobileMenu.classList.toggle('active');
             
             if (this.classList.contains('active')) {
                 document.body.style.overflow = 'hidden';
@@ -39,26 +41,61 @@ function setupZvonockButtons() {
     const zvonockBtn = document.getElementById('zvonockBtn');
     if (zvonockBtn) {
         zvonockBtn.addEventListener('click', function() {
-            window.location.href = '/index.html#contacts';
+            window.location.href = 'index.html#contacts';
         });
     }
 
     const mobileZvonockBtn = document.getElementById('mobileZvonockBtn');
     if (mobileZvonockBtn) {
         mobileZvonockBtn.addEventListener('click', function() {
-            window.location.href = '/index.html#contacts';
+            window.location.href = 'index.html#contacts';
             
-            if (document.querySelector('.burgerMenu').classList.contains('active')) {
-                document.querySelector('.burgerMenu').classList.remove('active');
-                document.querySelector('.mobileMenu').classList.remove('active');
+            if (domCache.burgerMenu?.classList.contains('active')) {
+                domCache.burgerMenu.classList.remove('active');
+                domCache.mobileMenu.classList.remove('active');
                 document.body.style.overflow = '';
             }
         });
     }
 }
 
+function smoothScroll(targetId) {
+    const targetElement = document.querySelector(targetId);
+    if (!targetElement) return;
+    
+    const headerHeight = document.querySelector('header')?.offsetHeight || 0;
+    const offsetTop = targetElement.offsetTop - headerHeight;
+    
+    window.scrollTo({
+        top: offsetTop,
+        behavior: 'smooth'
+    });
+}
+
 document.addEventListener('DOMContentLoaded', function() {
+    domCache.burgerMenu = document.querySelector('.burgerMenu');
+    domCache.mobileMenu = document.querySelector('.mobileMenu');
+    
     loadTourData();
     setupNavigation();
     setupZvonockButtons();
+
+    document.querySelectorAll('.navigationElementA, .mobileNav .navigationElement').forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            
+            if (domCache.burgerMenu?.classList.contains('active')) {
+                domCache.burgerMenu.classList.remove('active');
+                domCache.mobileMenu.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+            
+            if (targetId.includes('index.html')) {
+                window.location.href = targetId;
+            } else {
+                smoothScroll(targetId);
+            }
+        });
+    });
 });

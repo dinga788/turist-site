@@ -13,8 +13,9 @@
 }
 
 body{
-    font-family: Montserrat;
+    font-family: Montserrat, sans-serif;
     padding: 0 var(--side-padding);
+    overflow-x: hidden;
 }
 
 header {
@@ -30,7 +31,7 @@ header::before {
     transform: translateX(-50%);
     width: 100vw;
     height: 100%;
-    background-image: url(/src/image/bacgroundImg.jpg);
+    background-image: url(image/bacgroundImg.webp);
     background-size: cover;
     background-position: center;
     z-index: -1;
@@ -208,7 +209,6 @@ nav{
     box-shadow: 0 6px 15px rgba(173, 0, 0, 0.3);
 }
 
-
 .privetstvie{
     margin-top: auto;
     width: 730px;
@@ -292,7 +292,7 @@ h1{
 .tur{
      width: 100%;
     height: 370px;
-    background-image: url(/src/image/bacgroundImgPopular.jpg);
+    background-image: url(image/bacgroundImgPopular.webp);
     background-size: cover;
     background-position: center;
     position: relative;
@@ -337,7 +337,6 @@ h1{
     gap: 15px;
 }
 
-
 .turName{
     color: white;
     margin: 0;
@@ -353,6 +352,7 @@ h1{
 }
 
 .turCena{
+    font-size: 24px;
     color: white;
     margin: 0;
     white-space: nowrap;
@@ -386,13 +386,11 @@ h1{
 }
 
 /* aboutMe */
-
 .workers{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(264px, 1fr));
     gap: 20px;
     width: 100%;
-    
 }
 
 .worker{
@@ -441,7 +439,6 @@ h1{
 }
 
 /* reclama */
-
 .reclama {
     margin-top: 32px;
     width: 100%;
@@ -451,7 +448,7 @@ h1{
 .reclamaContainer {
     background: 
         linear-gradient(rgba(4, 17, 33, 0.5), rgba(4, 17, 33, 0.5)),
-        url(/src/image/bacgroundImg.jpg) center center/cover;
+        url(image/bacgroundImg.webp) center center/cover;
     padding: 30px 177px;
     min-height: 240px;
     display: flex;
@@ -491,26 +488,6 @@ h1{
     margin: 0;
 }
 
-.reclamaTitleAndDescription{
-    display: flex;
-    background-image: url(/src/image/bacgroundImgPopular.jpg);
-}
-
-.reclamaTitle{
-    width: 360px;
-    height: 114px;
-    color: white;
-    font-size: 32px;
-    margin-top: 0;
-}
-
-.reclamaDescription{
-    width: 360px;
-    height: 38px;
-    color: white;
-    font-size: 16px;
-}
-
 .simpleForm {
     flex: 1;
     max-width: 400px;
@@ -518,7 +495,6 @@ h1{
     flex-direction: column;
     gap: 20px;
 }
-
 
 .formGroup {
     position: relative;
@@ -538,8 +514,8 @@ h1{
 
 .formGroup input:focus {
     outline: none;
-    border-color: linear-gradient(to right, var(--gradientButtonStart), var(--gradientButtonEnd));
-    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+    border-color: var(--gradientButtonStart);
+    box-shadow: 0 0 0 3px rgba(173, 0, 0, 0.1);
 }
 
 .formGroup label {
@@ -589,7 +565,6 @@ h1{
 }
 
 /* hotTur */
-
 .hotTur{
     margin-top: 32px;
 }
@@ -611,7 +586,7 @@ h1{
             rgba(0, 0, 0, 0.3) 50%, 
             rgba(0, 0, 0, 0.1) 100% 
         ),
-        url(/src/image/bacgroundImg.jpg) center center/cover;
+        url(image/bacgroundImg.webp) center center/cover;
     padding: 44px 24px 24px 24px;
     display: flex;
     flex-direction: column;
@@ -632,7 +607,7 @@ h1{
             rgba(0, 0, 0, 0.3) 50%, 
             rgba(0, 0, 0, 0.1) 100% 
         ),
-        url(/src/image/bacgroundImg.jpg) center center/cover;
+        url(image/bacgroundImg.webp) center center/cover;
     z-index: 1;
     transition: transform 0.3s ease;
 }
@@ -707,7 +682,6 @@ h1{
 }
 
 /* turs */
-
 .turTitle{
     font-size: 44px;
     margin-top: 32px;
@@ -744,18 +718,6 @@ h1{
 .menuTitleElement.active {
     color: var(--gradientButtonStart);
     font-weight: 600;
-}
-
-@media (max-width: 576px) {
-    .menuTitleElement {
-        margin-right: 30px !important;
-    }
-}
-
-@media (max-width: 400px) {
-    .menuTitleElement {
-        margin-right: 20px !important;
-    }
 }
 
 .menuLine{
@@ -801,18 +763,6 @@ h1{
 
 .turSlider.slick-initialized {
     display: block;
-    animation: fadeIn 0.6s ease-in;
-}
-
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
 }
 
 .turSlider .slick-list {
@@ -1117,8 +1067,6 @@ h1{
     margin: 0;
 }
 
-
-
 .tour-detail {
     padding: 80px 0;
     min-height: 60vh;
@@ -1149,32 +1097,49 @@ h1{
     margin-bottom: 15px;
 }
 
-.podobratTur {
-    width: 215px;
-    height: 64px;
-    border-radius: 37px;
+.backToTurs {
+    display: inline-block;
+    padding: 15px 30px;
     background: linear-gradient(to right, var(--gradientButtonStart), var(--gradientButtonEnd));
     color: white;
-    font-size: 20px;
-    border: none;
-    cursor: pointer;
+    text-decoration: none;
+    border-radius: 37px;
+    font-size: 16px;
+    font-weight: 600;
     transition: all 0.3s ease;
     background-size: 200% 100%;
     background-position: left center;
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    border: none;
+    cursor: pointer;
     margin-top: 20px;
+    text-align: center;
+    min-width: 200px;
 }
 
-.podobratTur:hover {
+.backToTurs:hover {
     background-position: right center;
     transform: translateY(-2px);
     box-shadow: 0 6px 15px rgba(173, 0, 0, 0.3);
+    color: white;
+    text-decoration: none;
 }
 
+.hero-content {
+    text-align: center;
+    margin: auto 0;
+    padding-bottom: 80px;
+}
 
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content .individualTur {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: rgba(255, 255, 255, 0.9);
+}
 
 @media (max-width: 1600px) {
     .nameCompanion {
