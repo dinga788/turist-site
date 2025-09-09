@@ -8,74 +8,74 @@ const tours = [
         name: "Название тура в 2 строки",
         description: "Описание тура в 2 или 3 строки текста или как-то так",
         price: "99 999 ₽",
-        image: "image/bacgroundImgPopular.webp"
+        image: "./image/bacgroundImgPopular.webp"
     },
     {
         id: 2,
         name: "Название тура в 2 строки",
         description: "Описание тура в 2 или 3 строки текста или как-то так",
         price: "99 999 ₽",
-        image: "image/bacgroundImgPopular.webp"
+        image: "./image/bacgroundImgPopular.webp"
     },
     {
         id: 3,
         name: "Название тура в 2 строки",
         description: "Описание тура в 2 или 3 строки текста или как-то так",
         price: "99 999 ₽",
-        image: "image/bacgroundImgPopular.webp"
+        image: "./image/bacgroundImgPopular.webp"
     },
     {
         id: 4,
         name: "Название тура в 2 строки",
         description: "Описание тура в 2 или 3 строки текста или как-то так",
         price: "99 999 ₽",
-        image: "image/bacgroundImgPopular.webp"
+        image: "./image/bacgroundImgPopular.webp"
     }
 ];
 
 const tourCardsData = {
     menu1: [
-        { id: 101, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 102, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 103, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 104, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 105, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 106, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 107, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 108, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
+        { id: 101, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 102, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 103, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 104, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 105, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 106, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 107, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 108, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
     ],
     menu2: [
-        { id: 109, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "49 999 ₽" },
-        { id: 110, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 111, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 112, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 113, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 114, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 115, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 116, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
+        { id: 109, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "49 999 ₽" },
+        { id: 110, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 111, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 112, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 113, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 114, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 115, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 116, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
     ],
     menu3: [
-        { id: 117, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "59 999 ₽" },
-        { id: 118, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 119, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 120, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 121, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 122, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 123, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 124, image: "image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
+        { id: 117, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "59 999 ₽" },
+        { id: 118, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 119, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 120, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 121, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 122, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 123, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
+        { id: 124, image: "./image/bacgroundImg.webp", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
     ]
 };
 
 const newsData = [
     {
-        image: "image/bacgroundImg.webp",
+        image: "./image/bacgroundImg.webp",
         date: "16 окт. 2025",
         readingTime: "5 мин.",
         title: "Как выбрать тур: советы экспертов",
         description: "Подобрали для вас полезные рекомендации — как сэкономить, выбрать отель и не забыть важное."
     },
     {
-        image: "image/bacgroundImg.webp",
+        image: "./image/bacgroundImg.webp",
         date: "16 окт. 2025",
         readingTime: "5 мин.",
         title: "Как выбрать тур: советы экспертов",
@@ -92,7 +92,7 @@ function createPopularTourCard(tour) {
                 <div class="turCenaAndturButton">
                     <h3 class="turCena">${tour.price}</h3>
                     <a href="tour.html?id=${tour.id}" class="turButton">
-                        <img src="image/strelka.svg" alt="Подробнее" width="20" height="20" loading="lazy">
+                        <img src="./image/strelka.svg" alt="Подробнее" width="20" height="20" loading="lazy">
                     </a>
                 </div>
             </div>
@@ -109,7 +109,7 @@ function createNormalTourCard(cardData) {
                 <div class="turCardInfaCenaAndBtn">
                     <h3 class="turCardInfaCena">от ${cardData.price}</h3>
                     <a href="tour.html?id=${cardData.id}" class="turCardInfaBtn">
-                        <img src="image/strelkaBlack.svg" alt="Подробнее" width="20" height="20" loading="lazy">
+                        <img src="./image/strelkaBlack.svg" alt="Подробнее" width="20" height="20" loading="lazy">
                     </a>
                 </div>
             </div>
@@ -198,23 +198,37 @@ function setupEventListeners() {
         });
     }
 
-    document.querySelectorAll('.navigationElementA, .mobileNav .navigationElement').forEach(link => {
+    document.querySelectorAll('.navigationElementA').forEach(link => {
         link.addEventListener('click', function(e) {
             e.preventDefault();
             const targetId = this.getAttribute('href');
+            closeMobileMenu();
             smoothScroll(targetId);
         });
     });
 
-    document.getElementById('podobratTurBtn')?.addEventListener('click', () => smoothScroll('#tours'));
-    document.getElementById('zvonockBtn')?.addEventListener('click', () => smoothScroll('#contacts'));
-    document.getElementById('mobileZvonockBtn')?.addEventListener('click', function() {
+    document.querySelectorAll('.mobileNav .navigationElement').forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            closeMobileMenu();
+            smoothScroll(targetId);
+        });
+    });
+
+    document.getElementById('podobratTurBtn')?.addEventListener('click', () => {
+        closeMobileMenu();
+        smoothScroll('#tours');
+    });
+    
+    document.getElementById('zvonockBtn')?.addEventListener('click', () => {
+        closeMobileMenu();
         smoothScroll('#contacts');
-        if (domCache.burgerMenu?.classList.contains('active')) {
-            domCache.burgerMenu.classList.remove('active');
-            domCache.mobileMenu.classList.remove('active');
-            document.body.style.overflow = '';
-        }
+    });
+    
+    document.getElementById('mobileZvonockBtn')?.addEventListener('click', function() {
+        closeMobileMenu();
+        smoothScroll('#contacts');
     });
 
     document.querySelectorAll('.menuTitleElement').forEach((element, index) => {
@@ -223,6 +237,8 @@ function setupEventListeners() {
             renderAllTourCards(menuKey);
         });
     });
+
+    setupHotToursButtons();
 
     window.addEventListener('resize', () => {
         clearTimeout(resizeTimer);
@@ -234,16 +250,34 @@ function setupEventListeners() {
     });
 }
 
+function closeMobileMenu() {
+    if (domCache.burgerMenu?.classList.contains('active')) {
+        domCache.burgerMenu.classList.remove('active');
+        domCache.mobileMenu.classList.remove('active');
+        document.body.style.overflow = '';
+    }
+}
+
 function smoothScroll(targetId) {
-    const targetElement = document.querySelector(targetId);
-    if (!targetElement) return;
+    const target = document.querySelector(targetId);
+    if (!target) return;
     
-    const headerHeight = document.querySelector('header')?.offsetHeight || 0;
-    const offsetTop = targetElement.offsetTop - headerHeight;
-    
-    window.scrollTo({
-        top: offsetTop,
-        behavior: 'smooth'
+    target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+    });
+}
+
+function setupHotToursButtons() {
+    document.querySelectorAll('.hotTurBtn').forEach(button => {
+        button.addEventListener('click', function() {
+            const tourContainer = this.closest('.hotTurContainer');
+            const tourId = tourContainer.getAttribute('dataTourId');
+            
+            if (tourId) {
+                window.location.href = `tour.html?id=${tourId}`;
+            }
+        });
     });
 }
 
@@ -272,6 +306,4 @@ document.addEventListener('DOMContentLoaded', function() {
     renderNewsCards();
 
     setupEventListeners();
-
-    console.log('Сайт успешно загружен и оптимизирован');
 });

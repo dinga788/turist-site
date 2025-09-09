@@ -31,7 +31,7 @@ header::before {
     transform: translateX(-50%);
     width: 100vw;
     height: 100%;
-    background-image: url(image/bacgroundImg.webp);
+    background-image: url(./image/bacgroundImg.webp);
     background-size: cover;
     background-position: center;
     z-index: -1;
@@ -292,7 +292,7 @@ h1{
 .tur{
      width: 100%;
     height: 370px;
-    background-image: url(image/bacgroundImgPopular.webp);
+    background-image: url(./image/bacgroundImgPopular.webp);
     background-size: cover;
     background-position: center;
     position: relative;
@@ -448,7 +448,7 @@ h1{
 .reclamaContainer {
     background: 
         linear-gradient(rgba(4, 17, 33, 0.5), rgba(4, 17, 33, 0.5)),
-        url(image/bacgroundImg.webp) center center/cover;
+        url(./image/bacgroundImg.webp) center center/cover;
     padding: 30px 177px;
     min-height: 240px;
     display: flex;
@@ -586,7 +586,7 @@ h1{
             rgba(0, 0, 0, 0.3) 50%, 
             rgba(0, 0, 0, 0.1) 100% 
         ),
-        url(image/bacgroundImg.webp) center center/cover;
+        url(./image/bacgroundImg.webp) center center/cover;
     padding: 44px 24px 24px 24px;
     display: flex;
     flex-direction: column;
@@ -607,7 +607,7 @@ h1{
             rgba(0, 0, 0, 0.3) 50%, 
             rgba(0, 0, 0, 0.1) 100% 
         ),
-        url(image/bacgroundImg.webp) center center/cover;
+        url(./image/bacgroundImg.webp) center center/cover;
     z-index: 1;
     transition: transform 0.3s ease;
 }
@@ -718,6 +718,18 @@ h1{
 .menuTitleElement.active {
     color: var(--gradientButtonStart);
     font-weight: 600;
+}
+
+@media (max-width: 576px) {
+    .menuTitleElement {
+        margin-right: 30px !important;
+    }
+}
+
+@media (max-width: 400px) {
+    .menuTitleElement {
+        margin-right: 20px !important;
+    }
 }
 
 .menuLine{

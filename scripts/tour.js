@@ -8,14 +8,13 @@ function getUrlParameter(name) {
 function loadTourData() {
     const tourId = getUrlParameter('id');
     
-    if (!tourId) {
-        console.error('ID тура не указан');
-        return;
-    }
-
-    const tourIdElement = document.getElementById('tour-id');
-    if (tourIdElement) {
-        tourIdElement.textContent = tourId;
+    if (tourId) {
+        const tourIdElement = document.getElementById('tourId');
+        if (tourIdElement) {
+            tourIdElement.textContent = tourId;
+        }
+    } else {
+        console.warn('ID тура не указан в URL');
     }
 }
 
