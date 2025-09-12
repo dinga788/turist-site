@@ -1,182 +1,135 @@
-const tours = [
-    {
-        id: 1,
-        name: "Название тура в 2 строки",
-        description: "Описание тура в 2 или 3 строки текста или как-то так",
-        price: "99 999 ₽",
-        image: "/src/image/bacgroundImgPopular.jpg"
-    },
-    {
-        id: 2,
-        name: "Название тура в 2 строки",
-        description: "Описание тура в 2 или 3 строки текста или как-то так",
-        price: "99 999 ₽",
-        image: "/src/image/bacgroundImgPopular.jpg"
-    },
-    {
-        id: 3,
-        name: "Название тура в 2 строки",
-        description: "Описание тура в 2 или 3 строки текста или как-то так",
-        price: "99 999 ₽",
-        image: "/src/image/bacgroundImgPopular.jpg"
-    },
-    {
-        id: 4,
-        name: "Название тура в 2 строки",
-        description: "Описание тура в 2 или 3 строки текста или как-то так",
-        price: "99 999 ₽",
-        image: "/src/image/bacgroundImgPopular.jpg"
-    }
-];
+// Домашняя коллекция DOM-элементов
+const domCache = {};
+let currentMenu = 'menu1'; // Текущее выбранное меню по умолчанию
 
-const tourCardsData = {
-    menu1: [
-        { id: 101, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 102, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 103, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 104, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 105, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 106, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 107, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 107, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
-    ],
-    menu2: [
-        { id: 108, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "49 999 ₽" },
-        { id: 109, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 110, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 111, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 112, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 113, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 114, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 115, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
-    ],
-    menu3: [
-        { id: 116, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "59 999 ₽" },
-        { id: 117, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 118, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 119, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 120, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 121, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 122, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" },
-        { id: 123, image: "/src/image/bacgroundImg.jpg", title: "Название тура в одну, две или три строки текста", price: "39 999 ₽" }
-    ]
-};
+// Основной обработчик загрузки документа
+document.addEventListener('DOMContentLoaded', function() {
+    // Свяжем события и кэшируем элементы
+    bindEvents();
 
-const newsData = [
-    {
-        image: "/src/image/bacgroundImg.jpg",
-        date: "16 окт. 2025",
-        readingTime: "5 мин.",
-        title: "Как выбрать тур: советы экспертов",
-        description: "Подобрали для вас полезные рекомендации — как сэкономить, выбрать отель и не забыть важное."
-    },
-    {
-        image: "/src/image/bacgroundImg.jpg",
-        date: "16 окт. 2025",
-        readingTime: "5 мин.",
-        title: "Как выбрать тур: советы экспертов",
-        description: "Подобрали для вас полезные рекомендации — как сэкономить, выбрать отель и не забыть важное."
-    }
-];
-
-let currentMenu = 'menu1';
-
-function createPopularTourCard(tour) {
-    return `
-        <div class="tur" style="background-image: url('${tour.image}')">
-            <div class="turContent">
-                <h3 class="turName">${tour.name}</h3>
-                <p class="turDescription">${tour.description}</p>
-                <div class="turCenaAndturButton">
-                    <h3 class="turCena">${tour.price}</h3>
-                    <a href="/tour.html?id=${tour.id}" class="turButton">
-                        <img src="/src/image/strelka.svg" alt="Подробнее">
-                    </a>
-                </div>
-            </div>
-        </div>
-    `;
-}
-
-function createNormalTourCard(cardData) {
-    return `
-        <div class="turCard">
-            <img src="${cardData.image}" alt="${cardData.title}" class="turCardBacground">
-            <div class="turCardInfa">
-                <p class="turCardInfaDescription">${cardData.title}</p>
-                <div class="turCardInfaCenaAndBtn">
-                    <h3 class="turCardInfaCena">от ${cardData.price}</h3>
-                    <a href="/tour.html?id=${cardData.id}" class="turCardInfaBtn">
-                        <img src="/src/image/strelkaBlack.svg" alt="Подробнее">
-                    </a>
-                </div>
-            </div>
-        </div>
-    `;
-}
-
-function createNewsCard(news) {
-    return `
-        <div class="newsCard">
-            <img src="${news.image}" alt="${news.title}">
-            <div class="newsInfa">
-                <div class="newsDate">
-                    <h3>${news.date}</h3>
-                    <h3>•</h3>
-                    <h3>${news.readingTime}</h3>
-                </div>
-                <div class="newsTitleAndDescription">
-                    <h2>${news.title}</h2>
-                    <p>${news.description}</p>
-                </div>
-            </div>
-        </div>
-    `;
-}
-
-function renderPopularCards() {
-    const container = document.getElementById('popularCards');
-    if (!container) return console.error('Контейнер популярных карточек не найден!');
-    container.innerHTML = tours.map(createPopularTourCard).join('');
-}
-
-function renderAllTourCards(menuKey = 'menu1') {
-    const container = $('#turCardsContainer');
-    if (!container.length) return console.error('Контейнер всех туров не найден!');
-
-    if ($('#turCardsContainer').hasClass('slick-initialized')) {
-        $('#turCardsContainer').slick('unslick');
+    // Проверим доступность библиотек jQuery и Slick
+    if (typeof jQuery === 'undefined' || typeof jQuery.fn.slick === 'undefined') {
+        console.error('jQuery или Slick не были загружены!');
+        return;
     }
 
-    const cardsData = tourCardsData[menuKey] || [];
-    container.html(cardsData.map(createNormalTourCard).join(''));
+    // Добавляем обработчики для меню
+    setupMenuHandlers();
+    
+    // Инициализируем только первый слайдер
+    initializeFirstSlider();
+});
 
-    currentMenu = menuKey;
-    updateActiveMenu();
+// Установка событий и функций
+function bindEvents() {
+    // Кэшируем элементы
+    domCache.burgerMenu = document.querySelector('.burgerMenu');
+    domCache.mobileMenu = document.querySelector('.mobileMenu');
+    
+    // Меню-гамбургер
+    if (domCache.burgerMenu) {
+        domCache.burgerMenu.addEventListener('click', toggleMobileMenu);
+    }
 
-    setTimeout(() => {
-        if (cardsData.length > 0) initTurSlider();
-    }, 50);
+    // Обработчики кликов на навигационные ссылки
+    document.querySelectorAll('.navigationElementA').forEach(link => {
+        link.addEventListener('click', handleNavigationClick);
+    });
+
+    // Нажатие на кнопку заказа звонка
+    document.getElementById('zvonockBtn')?.addEventListener('click', scrollToContacts);
+    document.getElementById('mobileZvonockBtn')?.addEventListener('click', scrollToContacts);
+
+    // Клик на кнопку "Подобрать тур"
+    document.getElementById('podobratTurBtn')?.addEventListener('click', scrollToTours);
+    
+    // Обработчик для формы
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+        contactForm.addEventListener('submit', handleFormSubmit);
+    }
 }
 
-function renderNewsCards() {
-    const container = document.getElementById('newsCardsContainer');
-    if (!container) return console.error('Контейнер новостей не найден!');
-    container.innerHTML = newsData.map(createNewsCard).join('');
+// Добавьте эту функцию для обработки меню
+function setupMenuHandlers() {
+    const menuItems = document.querySelectorAll('.menuTitleElement');
+    const menuLines = document.querySelectorAll('.menuLineElement');
+    
+    menuItems.forEach((item, index) => {
+        // Добавляем data-атрибут если его нет
+        if (!item.dataset.menu) {
+            item.dataset.menu = `menu${index + 1}`;
+        }
+        
+        item.addEventListener('click', function() {
+            // Удаляем активный класс у всех элементов
+            menuItems.forEach(el => el.classList.remove('active'));
+            menuLines.forEach(el => el.classList.remove('active'));
+            
+            // Добавляем активный класс к текущему элементу
+            this.classList.add('active');
+            if (menuLines[index]) {
+                menuLines[index].classList.add('active');
+            }
+            
+            // Получаем ID меню из data-атрибута
+            const menuId = this.dataset.menu;
+            changeMenu(menuId);
+        });
+    });
 }
 
-function addNewCard(newCardData) {
-    tourCardsData.push(newCardData);
-    renderAllTourCards();
+// Функция для переключения меню
+function changeMenu(menuId) {
+    // Скрываем все слайдеры
+    document.querySelectorAll('.turSlider').forEach(slider => {
+        slider.classList.remove('active');
+        // Уничтожаем Slick слайдер для скрытых контейнеров
+        if (slider.classList.contains('slick-initialized')) {
+            jQuery(slider).slick('unslick');
+        }
+    });
+    
+    // Показываем выбранный слайдер
+    const targetSlider = document.getElementById(`slider${menuId.charAt(0).toUpperCase() + menuId.slice(1)}`);
+    if (targetSlider) {
+        targetSlider.classList.add('active');
+        
+        // Инициализируем Slick слайдер только если он еще не инициализирован
+        if (!targetSlider.classList.contains('slick-initialized')) {
+            initializeSlider(targetSlider);
+        }
+    }
+    
+    currentMenu = menuId;
 }
 
-function addNewsCard(newNews) {
-    newsData.push(newNews);
-    renderNewsCards();
+// Инициализация только первого слайдера
+function initializeFirstSlider() {
+    const firstSlider = document.querySelector('.turSlider');
+    if (firstSlider) {
+        firstSlider.classList.add('active');
+        initializeSlider(firstSlider);
+    }
+    
+    // Активируем первое меню
+    const firstMenuItem = document.querySelector('.menuTitleElement');
+    const firstMenuLine = document.querySelector('.menuLineElement');
+    if (firstMenuItem) {
+        firstMenuItem.classList.add('active');
+        // Добавляем data-атрибут если его нет
+        if (!firstMenuItem.dataset.menu) {
+            firstMenuItem.dataset.menu = 'menu1';
+        }
+    }
+    if (firstMenuLine) {
+        firstMenuLine.classList.add('active');
+    }
 }
 
-function initTurSlider() {
-    $('#turCardsContainer').slick({
+// Инициализация отдельного слайдера
+function initializeSlider(sliderElement) {
+    jQuery(sliderElement).slick({
         infinite: true,
         slidesToShow: 4,
         slidesToScroll: 1,
@@ -184,135 +137,129 @@ function initTurSlider() {
         dots: true,
         adaptiveHeight: true,
         responsive: [
-            { breakpoint: 1350, settings: { slidesToShow: 3, slidesToScroll: 1 } },
-            { breakpoint: 900, settings: { slidesToShow: 2, slidesToScroll: 1 } },
-            { breakpoint: 530, settings: { slidesToShow: 1, slidesToScroll: 1 } }
+            {
+                breakpoint: 1350,
+                settings: {
+                    slidesToShow: 3,
+                    dots: true
+                }
+            },
+            {
+                breakpoint: 900,
+                settings: {
+                    slidesToShow: 2,
+                    dots: true
+                }
+            },
+            {
+                breakpoint: 530,
+                settings: {
+                    slidesToShow: 1,
+                    dots: true
+                }
+            }
         ]
-    }).on('init', function() {
-        $(this).addClass('slick-initialized');
     });
-    
-    $(window).on('resize', () => $('#turCardsContainer').slick('resize'));
 }
 
-function smoothScroll(targetId) {
-    const targetElement = document.querySelector(targetId);
-    if (!targetElement) return;
-    targetElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+// Открытие/закрытие мобильного меню
+function toggleMobileMenu(event) {
+    event.currentTarget.classList.toggle('active');
+    domCache.mobileMenu.classList.toggle('active');
+    document.body.style.overflow = domCache.mobileMenu.classList.contains('active') ? 'hidden' : '';
 }
 
-function scrollToTarget(targetId) {
-    const targetElement = document.querySelector(targetId);
-    if (targetElement) {
-        const headerHeight = document.querySelector('header').offsetHeight;
-        const offsetTop = targetElement.offsetTop - headerHeight;
-        window.scrollTo({ top: offsetTop, behavior: 'smooth' });
+// Прокрутка к нужному разделу
+function scrollToSection(sectionId) {
+    const section = document.querySelector(sectionId);
+    if (section) {
+        section.scrollIntoView({behavior: 'smooth'});
     }
 }
 
-function updateActiveMenuOnScroll() {
-    const sections = document.querySelectorAll('section[id], header[id]');
-    const navLinks = document.querySelectorAll('.navigationElementA, .mobileNav .navigationElement');
-    let currentSection = '';
-    
-    sections.forEach(section => {
-        const sectionTop = section.offsetTop - 150;
-        const sectionHeight = section.offsetHeight;
-        if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
-            currentSection = '#' + section.getAttribute('id');
-        }
-    });
-    
-    navLinks.forEach(link => {
-        link.classList.remove('active');
-        if (link.getAttribute('href') === currentSection) link.classList.add('active');
-    });
+// Обработка кликов на навигационные ссылки
+function handleNavigationClick(event) {
+    event.preventDefault();
+    const targetId = this.getAttribute('href');
+    scrollToSection(targetId);
+    closeMobileMenu();
 }
 
-function setupHotTours() {
-    document.querySelectorAll('.hotTurBtn').forEach(button => {
-        button.addEventListener('click', function() {
-            const container = this.closest('.hotTurContainer');
-            const tourId = container.getAttribute('dataTourId');
-            if (tourId) window.location.href = `/tour.html?id=${tourId}`;
-        });
-    });
+// Прокрутка к контактам
+function scrollToContacts() {
+    scrollToSection('#contacts');
+    closeMobileMenu();
 }
 
-function updateActiveMenu() {
-    const menuElements = document.querySelectorAll('.menuTitleElement');
-    const lineElements = document.querySelectorAll('.menuLineElement');
-    
-    menuElements.forEach(el => el.classList.remove('active'));
-    lineElements.forEach(el => el.classList.remove('active'));
-    
-    const activeIndex = ['menu1', 'menu2', 'menu3'].indexOf(currentMenu);
-    if (activeIndex !== -1) {
-        menuElements[activeIndex].classList.add('active');
-        lineElements[activeIndex].classList.add('active');
-    }
+// Прокрутка к турам
+function scrollToTours() {
+    scrollToSection('#tours');
+    closeMobileMenu();
 }
 
-document.addEventListener('DOMContentLoaded', function() {
-    if (typeof jQuery === 'undefined' || typeof jQuery.fn.slick === 'undefined') {
-        return console.error('jQuery или Slick не загружены!');
-    }
-
-    renderPopularCards();
-    renderAllTourCards('menu1');
-    renderNewsCards();
-    setupHotTours();
-
-    document.querySelectorAll('.menuTitleElement').forEach((element, index) => {
-        element.addEventListener('click', () => {
-            const menuKey = ['menu1', 'menu2', 'menu3'][index];
-            renderAllTourCards(menuKey);
-        });
-    });
-    
-    console.log('Популярные карточки загружены:', tours.length);
-    console.log('Все туры загружены:', Object.keys(tourCardsData).reduce((acc, key) => acc + tourCardsData[key].length, 0));
-});
-
-document.querySelectorAll('.mobileNav .navigationElement').forEach(link => {
-    link.addEventListener('click', () => {
-        document.querySelector('.burgerMenu').classList.remove('active');
-        document.querySelector('.mobileMenu').classList.remove('active');
+// Закрытие мобильного меню
+function closeMobileMenu() {
+    if (domCache.burgerMenu && domCache.burgerMenu.classList.contains('active')) {
+        domCache.burgerMenu.classList.remove('active');
+        domCache.mobileMenu.classList.remove('active');
         document.body.style.overflow = '';
-    });
+    }
+}
+
+// Обработчик отправки формы
+function handleFormSubmit(event) {
+    event.preventDefault();
+    
+    const nameInput = document.getElementById('name');
+    const phoneInput = document.getElementById('phone');
+    
+    // Простая валидация
+    if (!nameInput.value.trim()) {
+        alert('Пожалуйста, введите ваше имя');
+        nameInput.focus();
+        return;
+    }
+    
+    if (!phoneInput.value.trim()) {
+        alert('Пожалуйста, введите ваш телефон');
+        phoneInput.focus();
+        return;
+    }
+    
+    // Здесь можно добавить отправку данных на сервер
+    alert('Спасибо! Мы свяжемся с вами в ближайшее время.');
+    
+    // Очищаем форму
+    event.target.reset();
+}
+
+// Таймер для отслеживания изменений размера окна
+let resizeTimer;
+
+// Регистрация слушателей изменения размера окна
+window.addEventListener('resize', function() {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(updateLayout, 250);
 });
 
-document.querySelector('.burgerMenu').addEventListener('click', function() {
-    this.classList.toggle('active');
-    const mobileMenu = document.querySelector('.mobileMenu');
-    mobileMenu.classList.toggle('active');
-    document.body.style.overflow = this.classList.contains('active') ? 'hidden' : '';
-});
+// Обновляет позицию слайдера при изменении размера окна
+function updateLayout() {
+    const activeSlider = document.querySelector('.turSlider.active');
+    if (activeSlider && typeof jQuery !== 'undefined' && jQuery.fn.slick && activeSlider.classList.contains('slick-initialized')) {
+        jQuery(activeSlider).slick('resize');
+    }
+}
 
-document.querySelectorAll('.navigationElementA, .mobileNav .navigationElement').forEach(link => {
-    link.addEventListener('click', function(e) {
+// Плавная прокрутка для всех якорных ссылок
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
         e.preventDefault();
-        const targetId = this.getAttribute('href');
-        
-        if (document.querySelector('.burgerMenu').classList.contains('active')) {
-            document.querySelector('.burgerMenu').classList.remove('active');
-            document.querySelector('.mobileMenu').classList.remove('active');
-            document.body.style.overflow = '';
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
         }
-        
-        smoothScroll(targetId);
     });
 });
-
-document.getElementById('podobratTurBtn').addEventListener('click', () => smoothScroll('#tours'));
-document.getElementById('zvonockBtn').addEventListener('click', () => smoothScroll('#contacts'));
-document.getElementById('mobileZvonockBtn').addEventListener('click', function() {
-    smoothScroll('#contacts');
-    if (document.querySelector('.burgerMenu').classList.contains('active')) {
-        document.querySelector('.burgerMenu').classList.remove('active');
-        document.querySelector('.mobileMenu').classList.remove('active');
-        document.body.style.overflow = '';
-    }
-});
-
-window.addEventListener('scroll', updateActiveMenuOnScroll);
